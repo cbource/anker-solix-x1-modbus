@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cbource/anker-solix-x1-modbus/main/custom_components/anker_solix_x1/brand/icon.png" alt="Anker Solix X1 Modbus" width="128">
+  <img src="https://raw.githubusercontent.com/GrizzlyKi/anker-solix-x1-modbus/main/custom_components/anker_solix_x1/brand/icon.png" alt="Anker Solix X1 Modbus" width="128">
 </p>
 
 # Anker Solix X1 Modbus Integration
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
-[![GitHub Release](https://img.shields.io/github/v/release/cbource/anker-solix-x1-modbus-multi10)](https://github.com/cbource/anker-solix-x1-modbus-multi10/releases)
-[![Downloads](https://img.shields.io/github/downloads/cbource/anker-solix-x1-modbus-multi10/total)](https://github.com/cbource/anker-solix-x1-modbus-multi10/releases)
-[![HACS Validation](https://github.com/cbource/anker-solix-x1-modbus-multi10/actions/workflows/hacs.yaml/badge.svg)](https://github.com/cbource/anker-solix-x1-modbus-multi10/actions/workflows/hacs.yaml)
-[![Hassfest](https://github.com/cbource/anker-solix-x1-modbus-multi10/actions/workflows/hassfest.yaml/badge.svg)](https://github.com/cbource/anker-solix-x1-modbus-multi10/actions/workflows/hassfest.yaml)
-[![License](https://img.shields.io/github/license/cbource/anker-solix-x1-modbus-multi10)](LICENSE)
-[![Open in HACS](https://img.shields.io/badge/Open%20in-HACS-41BDF5.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=cbource&repository=anker-solix-x1-modbus-multi10&category=integration)
+[![GitHub Release](https://img.shields.io/github/v/release/GrizzlyKi/anker-solix-x1-modbus-multi10)](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/releases)
+[![Downloads](https://img.shields.io/github/downloads/GrizzlyKi/anker-solix-x1-modbus-multi10/total)](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/releases)
+[![HACS Validation](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/actions/workflows/hacs.yaml/badge.svg)](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/actions/workflows/hacs.yaml)
+[![Hassfest](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/actions/workflows/hassfest.yaml/badge.svg)](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/actions/workflows/hassfest.yaml)
+[![License](https://img.shields.io/github/license/GrizzlyKi/anker-solix-x1-modbus-multi10)](LICENSE)
+[![Open in HACS](https://img.shields.io/badge/Open%20in-HACS-41BDF5.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=GrizzlyKi&repository=anker-solix-x1-modbus-multi10&category=integration)
 
 A custom Home Assistant integration to communicate with Anker Solix X1 energy storage systems via Modbus TCP.
 
@@ -20,7 +20,7 @@ This integration was built to replace manual `modbus.yaml` configurations, allow
 
 | Controls | Sensors |
 |---|---|
-| ![Device page showing the control entities](https://raw.githubusercontent.com/cbource/anker-solix-x1-modbus/main/docs/images/device-controls.png) | ![Device page showing sensor entities](https://raw.githubusercontent.com/cbource/anker-solix-x1-modbus/main/docs/images/device-sensors.png) |
+| ![Device page showing the control entities](https://raw.githubusercontent.com/GrizzlyKi/anker-solix-x1-modbus/main/docs/images/device-controls.png) | ![Device page showing sensor entities](https://raw.githubusercontent.com/GrizzlyKi/anker-solix-x1-modbus/main/docs/images/device-sensors.png) |
 
 ## Requirements
 - Home Assistant 2024.12.0 or newer.
@@ -44,10 +44,10 @@ This integration exposes all critical metrics across various categories, includi
 ## Installation
 
 ### Method 1: HACS (Recommended)
-[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=cbource&repository=anker-solix-x1-modbus&category=integration)
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=GrizzlyKi&repository=anker-solix-x1-modbus&category=integration)
 
 1. Open Home Assistant and navigate to **HACS**.
-2. Search for **Anker Solix X1 Modbus** (until it is in the default HACS list, add `https://github.com/cbource/anker-solix-x1-modbus` as a custom repository of type **Integration**).
+2. Search for **Anker Solix X1 Modbus** (until it is in the default HACS list, add `https://github.com/GrizzlyKi/anker-solix-x1-modbus` as a custom repository of type **Integration**).
 3. Click **Download**.
 4. Restart Home Assistant.
 5. Go to **Settings > Devices & services > Add integration** and search for **Anker Solix X1 Modbus**.
