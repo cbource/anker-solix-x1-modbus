@@ -5,12 +5,12 @@
 # Anker Solix X1 Modbus Integration
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
-[![GitHub Release](https://img.shields.io/github/v/release/cbource/anker-solix-x1-modbus)](https://github.com/cbource/anker-solix-x1-modbus/releases)
-[![Downloads](https://img.shields.io/github/downloads/cbource/anker-solix-x1-modbus/total)](https://github.com/cbource/anker-solix-x1-modbus/releases)
-[![HACS Validation](https://github.com/cbource/anker-solix-x1-modbus/actions/workflows/hacs.yaml/badge.svg)](https://github.com/cbource/anker-solix-x1-modbus/actions/workflows/hacs.yaml)
-[![Hassfest](https://github.com/cbource/anker-solix-x1-modbus/actions/workflows/hassfest.yaml/badge.svg)](https://github.com/cbource/anker-solix-x1-modbus/actions/workflows/hassfest.yaml)
-[![License](https://img.shields.io/github/license/cbource/anker-solix-x1-modbus)](LICENSE)
-[![Open in HACS](https://img.shields.io/badge/Open%20in-HACS-41BDF5.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=cbource&repository=anker-solix-x1-modbus&category=integration)
+[![GitHub Release](https://img.shields.io/github/v/release/cbource/anker-solix-x1-modbus-multi10)](https://github.com/cbource/anker-solix-x1-modbus-multi10/releases)
+[![Downloads](https://img.shields.io/github/downloads/cbource/anker-solix-x1-modbus-multi10/total)](https://github.com/cbource/anker-solix-x1-modbus-multi10/releases)
+[![HACS Validation](https://github.com/cbource/anker-solix-x1-modbus-multi10/actions/workflows/hacs.yaml/badge.svg)](https://github.com/cbource/anker-solix-x1-modbus-multi10/actions/workflows/hacs.yaml)
+[![Hassfest](https://github.com/cbource/anker-solix-x1-modbus-multi10/actions/workflows/hassfest.yaml/badge.svg)](https://github.com/cbource/anker-solix-x1-modbus-multi10/actions/workflows/hassfest.yaml)
+[![License](https://img.shields.io/github/license/cbource/anker-solix-x1-modbus-multi10)](LICENSE)
+[![Open in HACS](https://img.shields.io/badge/Open%20in-HACS-41BDF5.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=cbource&repository=anker-solix-x1-modbus-multi10&category=integration)
 
 A custom Home Assistant integration to communicate with Anker Solix X1 energy storage systems via Modbus TCP.
 
