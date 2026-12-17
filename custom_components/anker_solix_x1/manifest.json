@@ -6,9 +6,9 @@
     ],
     "config_flow": true,
     "dependencies": [],
-    "documentation": "https://github.com/cbource/anker-solix-x1-modbus-multi10",
+    "documentation": "https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10",
     "iot_class": "local_polling",
-    "issue_tracker": "https://github.com/cbource/anker-solix-x1-modbus-multi10/issues",
+    "issue_tracker": "https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/issues",
     "requirements": [
         "pymodbus>=3.10.0"
     ],
