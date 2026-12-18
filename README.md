@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/GrizzlyKi/anker-solix-x1-modbus/main/custom_components/anker_solix_x1/brand/icon.png" alt="Anker Solix X1 Modbus" width="128">
+  <img src="https://raw.githubusercontent.com/GrizzlyKi/anker-solix-x1-modbus-multi10/main/custom_components/anker_solix_x1/brand/icon.png" alt="Anker Solix X1 Modbus" width="128">
 </p>
 
 # Anker Solix X1 Modbus Integration
@@ -20,7 +20,7 @@ This integration was built to replace manual `modbus.yaml` configurations, allow
 
 | Controls | Sensors |
 |---|---|
-| ![Device page showing the control entities](https://raw.githubusercontent.com/GrizzlyKi/anker-solix-x1-modbus/main/docs/images/device-controls.png) | ![Device page showing sensor entities](https://raw.githubusercontent.com/GrizzlyKi/anker-solix-x1-modbus/main/docs/images/device-sensors.png) |
+| ![Device page showing the control entities](https://raw.githubusercontent.com/GrizzlyKi/anker-solix-x1-modbus-multi10/main/docs/images/device-controls.png) | ![Device page showing sensor entities](https://raw.githubusercontent.com/GrizzlyKi/anker-solix-x1-modbus-multi10/main/docs/images/device-sensors.png) |
 
 ## Requirements
 - Home Assistant 2024.12.0 or newer.
